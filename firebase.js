@@ -31,13 +31,13 @@ import {
 
 // Configuración de Firebase: NUEVO proyecto perfumesluis-b2876
 const firebaseConfig = {
-  apiKey: "AIzaSyDTiop4G6zw4IOPId38lj2s6mmLNDMpVtk",
-  authDomain: "perfumesluis-b2876.firebaseapp.com",
-  projectId: "perfumesluis-b2876",
-  storageBucket: "perfumesluis-b2876.firebasestorage.app",
-  messagingSenderId: "853799892691",
-  appId: "1:853799892691:web:4bb1249d8c81a72ed78626",
-  measurementId: "G-QSPPEM217L"
+  apiKey: "AIzaSyAM-WcmdpxJmfh2-AiYRaMF9x7csD-tsIw",
+  authDomain: "studiom-60fcb.firebaseapp.com",
+  projectId: "studiom-60fcb",
+  storageBucket: "studiom-60fcb.firebasestorage.app",
+  messagingSenderId: "790702404721",
+  appId: "1:790702404721:web:3ca6f2ebaf7e41566d97d0",
+  measurementId: "G-WRXXV25731"
 };
 
 // Initialize Firebase
