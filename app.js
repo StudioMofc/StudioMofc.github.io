@@ -40,8 +40,8 @@ import {
 // Número de WhatsApp (formato internacional, sin "+") al que llegan los pedidos.
 // Cámbialo aquí si el pedido debe ir a otro número (p. ej. 51933793291).
 const STORE = {
-    name: "Perfumes Luis",
-    whatsapp: "51920700665",
+    name: "Luis Angel",
+    whatsapp: "51962388677",
     orderPrefix: "PL"
 };
 
@@ -61,7 +61,7 @@ const DEFAULT_CATEGORIES = ["Hombre", "Mujer", "Unisex"]; // solo se ofrecen si 
    - Si lo dejas vacío (""), el banner muestra el degradado de la marca.
    - Recomendado: video corto (10-20 s), horizontal, de 1080p y menos de 8 MB.
    ========================================================================== */
-const HERO_VIDEO_URL = "";
+const HERO_VIDEO_URL = "https://videotourl.com/videos/1797411620332-3edfc483-7c85-4325-8961-bd88062c897e.mp4";
 
 // Imagen por defecto para categorías sin portada (SVG interno, no hace ninguna descarga)
 const DEFAULT_CATEGORY_COVER = "data:image/svg+xml;utf8," + encodeURIComponent(
